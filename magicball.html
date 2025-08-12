@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>magic ball</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-image:linear-gradient(rgb(213, 22, 235),rgba(29, 230, 14, 0.895), rgba(18, 18, 240, 0.717));
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .circle-1{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(240, 37, 169),rgb(33, 208, 33));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+        }
+        .circle-2{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(66, 63, 239),rgb(207, 241, 14));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 3.5s;
+            animation-iteration-count: infinite;
+        }
+        .circle-3{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(17, 220, 231),rgb(190, 15, 234));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+        }
+        .circle-4{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(6, 145, 69),rgb(210, 9, 9));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 4.5s;
+            animation-iteration-count: infinite;
+        }
+        .circle-5{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(210, 186, 7),rgb(227, 19, 19));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+        .circle-6{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(13, 16, 223),rgb(76, 217, 208));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 5.5s;
+            animation-iteration-count: infinite;
+        }
+        .circle-7{
+            height:100px ;
+            width: 100px;
+            border-radius:999px ;
+            background-image: linear-gradient( to left,rgb(219, 114, 163),rgb(23, 85, 219));
+            box-shadow:3px 3px 5px rgba(250, 223, 223, 0.822) ;
+            animation-name: bounce;
+            animation-duration: 6s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes bounce{
+            0%{
+                transform: translateY(0px);
+             
+            }
+            50%{
+                transform: translateY(-100%);
+                }
+                100%{
+                    transform: translateY(0px);
+                }
+        }
+     </style>
+
+</head>
+<body>
+    <section class="circle-1"></section>
+    <section class="circle-2"></section>
+    <section class="circle-3"></section>
+    <section class="circle-4"></section>
+    <section class="circle-5"></section>
+    <section class="circle-6"></section>
+    <section class="circle-7"></section>
+</body>
+</html>
